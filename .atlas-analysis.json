@@ -1,0 +1,111 @@
+{
+  "projectType": "saas",
+  "projectName": "TransitoMVC Sabaneta",
+  "projectDescription": "Traffic management system for the municipality of Sabaneta to manage vehicles, owners, agents, cameras, and traffic infractions.",
+  "theme": "linden",
+  "primaryColor": "#1e40af",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e3a8a",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "features"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              "getting-started/installation",
+              "getting-started/quickstart",
+              "getting-started/configuration"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/propietarios",
+              "features/vehiculos",
+              "features/agentes",
+              "features/camaras",
+              "features/infracciones",
+              "features/reportes"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/mvc-pattern",
+              "architecture/database",
+              "architecture/frontend",
+              "architecture/backend"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/environment-variables",
+              "deployment/database-setup"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/propietarios",
+              "api/vehiculos",
+              "api/agentes",
+              "api/camaras",
+              "api/infracciones"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Owner management (individuals and companies)",
+    "Vehicle registration and tracking",
+    "Traffic agent management",
+    "Detection camera management",
+    "Infraction registration and tracking",
+    "Comprehensive reporting system",
+    "MVC architecture with layered design",
+    "PostgreSQL database with referential integrity",
+    "Docker containerization for easy deployment",
+    "RESTful API with Express backend",
+    "React frontend with modern UI"
+  ],
+  "publicApiSurface": [
+    "GET /api/propietarios - List all owners",
+    "POST /api/propietarios - Create owner",
+    "GET /api/vehiculos - List all vehicles",
+    "POST /api/vehiculos - Register vehicle",
+    "GET /api/vehiculos/:placa - Get vehicle by plate",
+    "GET /api/agentes - List all traffic agents",
+    "POST /api/agentes - Create traffic agent",
+    "GET /api/camaras - List all cameras",
+    "POST /api/camaras - Register camera",
+    "GET /api/infracciones - List all infractions",
+    "POST /api/infracciones - Register infraction",
+    "GET /api/health - Health check endpoint"
+  ]
+}
